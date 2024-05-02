@@ -7,11 +7,11 @@
     <meta http-equiv="Content-Script-Type" content="text/javascript">
     <meta name="robots" content="noindex,nofollow,noarchive">
     <!-- ★投稿する掲示板のタイトル -->
-    <title>「AXNOS Paint」動作サンプル</title>
-    <script defer="defer" src="axnospaint-lib-1.99.84.min.js"></script>
+    <title>AXNOS Paint（アクノスペイント）動作サンプル</title>
+    <script defer="defer" src="axnospaint-lib-demo-2.0.0.min.js"></script>
     <script>
         // 画面上部のお知らせ領域に表示するテキスト（掲示板名を想定）
-        const HEADER_TEXT = document.getElementsByTagName('title')[0].textContent;
+        const HEADER_TEXT = '※サンプルのため、投稿機能は実際に動作しません。';
 
         // ページ遷移防止
         window.onbeforeunload = function (event) {
@@ -25,10 +25,10 @@
                 headerText: HEADER_TEXT,
                 expansionTab: {
                     name: 'ヘルプ',
-                    msg: '説明書（ニコニコ大百科のAXNOS Paintの記事）を別タブで開きます。',
-                    link: 'https://dic.nicovideo.jp/id/5647384',
+                    msg: '説明書（ニコニコ大百科のAXNOS Paint:ヘルプの記事）を別タブで開きます。',
+                    link: 'https://dic.nicovideo.jp/id/5703111',
                 },
-                post : function (){
+                post: function () {
                     alert('サンプルのため、投稿機能は動作しません。');
                 }
             });

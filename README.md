@@ -1,7 +1,7 @@
-# AXNOS Paint
+# ichiyasaGitSample
 
-* 2024/12/8 [version 2.4.0 (2024-12-07T13:07:39.162Z)](https://github.com/axnospaint/axnospaint-lib/releases/tag/v2.4.0)を公開しました。  
-* 更新履歴は[Releases](https://github.com/axnospaint/axnospaint-lib/releases)をご覧ください。
+* 2024/12/8 [version 2.4.0 (2024-12-07T13:07:39.162Z)](https://github.com/axnospaint/ichiyasaGitSample/releases/tag/v2.4.0)を公開しました。  
+* 更新履歴は[Releases](https://github.com/axnospaint/ichiyasaGitSample/releases)をご覧ください。
 
 ## 概要
 AXNOS Paint（アクノスペイント）は「お絵かき掲示板サイト」での利用を想定したペイントツールです。画像掲示板サービス運営者向けに設計しておりますが、ローカル環境で使用することも可能です。
@@ -23,7 +23,7 @@ AXNOS Paint（アクノスペイント）は「お絵かき掲示板サイト」
 
 ![Sample Image](docs/pic/ss00.jpg)
 
-* [https://axnospaint.github.io/axnospaint-lib/](https://axnospaint.github.io/axnospaint-lib/)  
+* [https://axnospaint.github.io/ichiyasaGitSample/](https://axnospaint.github.io/ichiyasaGitSample/)  
  こちらのページで動作確認できます。（画像の投稿はできません）
 
 ## 機能マニュアル
@@ -42,16 +42,16 @@ AXNOS Paint:ヘルプ - ニコニコ大百科（外部サイト）
 ## 導入
 
 ### ファイル構成
-[Releases](https://github.com/axnospaint/axnospaint-lib/)から最新版をダウンロードし、`/dist/`内の以下のファイルをサーバーに配置してください。
+[Releases](https://github.com/axnospaint/ichiyasaGitSample/)から最新版をダウンロードし、`/dist/`内の以下のファイルをサーバーに配置してください。
 ```
 index.html（起動用htmlファイル）
-axnospaint-lib-2.x.x.min.js（ビルド済jsファイル。バージョンによってxの数値は変動します）
+ichiyasaGitSample-2.x.x.min.js（ビルド済jsファイル。バージョンによってxの数値は変動します）
 ```
 ### 起動用htmlファイル
 最小構成の例を以下に示します。提供するサービスに合わせて後述のオプションを指定してください。
 ```html
 <head>
-    <script defer="defer" src="axnospaint-lib-2.x.x.min.js"></script>
+    <script defer="defer" src="ichiyasaGitSample-2.x.x.min.js"></script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             new AXNOSPaint({
@@ -317,7 +317,7 @@ AXNOS Paintが表示している一部の単語を、ユーザーが指定した
 * 提供するサービスに合わせて、ボタンのラベルや注意事項などを、より適切なメッセージに変更することできます。
 * 多言語対応としても利用できます。（データはユーザーが用意する必要があります）
 * 特定の単語のみ置換可能で、設定画面や各種メッセージ等には対応していません。
-* 辞書ファイルのサンプルと作成方法は[こちら](https://github.com/axnospaint/axnospaint-lib-dictionary)（動作無保証）
+* 辞書ファイルのサンプルと作成方法は[こちら](https://github.com/axnospaint/ichiyasaGitSample-dictionary)（動作無保証）
 
 辞書ファイルをサーバーに配置し、起動オプション`dictionary`にファイルパスを指定する。
 ```js
@@ -376,14 +376,14 @@ webpack5を使用し、.pngファイルや.cssファイルを含めた全ファ�
  npm run prod
 ```
 * ファイルの出力先は`/dist`
-* ファイル名は`index.html`,`axnospaint-lib-2.x.x.min.js`（バージョン番号はpackage.jsonに依存します）
+* ファイル名は`index.html`,`ichiyasaGitSample-2.x.x.min.js`（バージョン番号はpackage.jsonに依存します）
 
 Webデモ版プロダクションビルド
 ```
  npm run prod-demo
 ```
 * ファイルの出力先は`/docs/latest`
-* ファイル名は`index.html`,`axnospaint-lib-demo-2.x.x.min.js`（バージョン番号はpackage.jsonに依存します）
+* ファイル名は`index.html`,`ichiyasaGitSample-demo-2.x.x.min.js`（バージョン番号はpackage.jsonに依存します）
 * Webデモ版にはマスコット機能が追加されます。
 
 ### マスコット機能

@@ -1,4 +1,4 @@
-# introriculum
+# Image-Segmentation
 
 * 2024/12/8 [version 2.4.0 (2024-12-07T13:07:39.162Z)](https://github.com/axnospaint/ichiyasaGitSample/releases/tag/v2.4.0)を公開しました。  
 * 更新履歴は[Releases](https://github.com/axnospaint/ichiyasaGitSample/releases)をご覧ください。
